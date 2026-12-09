@@ -1,0 +1,25 @@
+{
+  "name": "loefella",
+  "version": "1.0.0",
+  "description": "Loefella bakery website: front end only (React, Vite, GSAP) with mock data.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource/instrument-sans": "^5.3.0",
+    "@gsap/react": "^2.1.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "gsap": "^3.15.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.2.1",
+    "vite": "^8.3.5"
+  }
+}
